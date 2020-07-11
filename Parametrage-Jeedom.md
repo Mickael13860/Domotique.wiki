@@ -1,5 +1,5 @@
 arametrage de Jeedom
-l'installation :
+l'installation:
 wget -O- https://raw.githubusercontent.com/jeedom/core/master/install/install.sh | sudo bash
 Jeedom : 1ere connexion - login: admin pwd: admin
 Jeedom : changer mot de passe - Profil\Admin\Sécurité\ XXXXXX
@@ -28,7 +28,7 @@ Objet parent : Maison
 Bot Token : obenu en tapant la commande /mybots sur BotFather
 Créer automatiquement les nouveaux contacts
 Il faut ensuite envoyer un message avec le bot sur mobile pour voir apparaitre les contacts
-###Z-Wave
+Z-Wave
 Port clé Z-Wave : Raspberry pi (/dev/tty/AMAO)
 Port du Serveur (laisser vide par défault) : 8083
 Port clé stick SUB gen 5 : Auto
